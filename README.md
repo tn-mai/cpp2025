@@ -36,6 +36,10 @@
 15. [継承と仮想関数](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第19回_継承と仮想関数.ipynb)
 16. [コンテナ、イテレータ、汎用アルゴリズム、auto](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第13回_コンテナ_イテレータ_汎用アルゴリズム.ipynb)
 
+[後期中間テスト](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/後期中間テスト.ipynb)
+
+[後期総合テスト](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/後期総合テスト.ipynb)
+
 来年度:
 
 17. [連想配列と連結リスト](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第14回_連想配列と連結リスト.ipynb)
@@ -46,8 +50,6 @@
 22. [スレッドと排他制御](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第22回_スレッドと排他制御.ipynb)
 23. [KISS,DRY,YAGNI,SOLID]
 24. [デザインパターン]
-
-[後期総合テスト](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/後期総合テスト.ipynb)
 
 どこかに入れる:
 範囲for, 関数オブジェクト, 関数ポインタ, 例外, KISS, 除算が遅い話, strict aliasingルール,
