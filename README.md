@@ -33,7 +33,8 @@
 12. [C互換ライブラリ、乱数](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第12回_C互換ライブラリ_乱数.ipynb)
 13. [構造体とクラス、const関数](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第15回_構造体とクラス.ipynb)
 14. [動的メモリ管理とスマートポインタ](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第16回_動的メモリ管理とスマートポインタ.ipynb)
-15. [継承と仮想関数](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第19回_継承と仮想関数.ipynb)
+15. [継承と仮想関数(新)](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第19回_継承と仮想関数.ipynb)<br>
+    [継承と仮想関数(旧)](https://colab.research.google.com/github/tn-mai/cpp2025/blob/5d38dfbc76b7b7e5a4155658be170e5bc59d732a/C%2B%2B言語_第19回_継承と仮想関数.ipynb)
 16. [コンテナ、イテレータ、汎用アルゴリズム、auto](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/C%2B%2B言語_第13回_コンテナ_イテレータ_汎用アルゴリズム.ipynb)
 
 [後期中間テスト](https://colab.research.google.com/github/tn-mai/cpp2025/blob/main/後期中間テスト.ipynb)
